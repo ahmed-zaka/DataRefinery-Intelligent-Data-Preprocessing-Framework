@@ -1,0 +1,26 @@
+==================================================
+DATA CLEANING & PREPROCESSING REPORT
+==================================================
+
+1. Data Cleaning Statistics
+------------------------------
+Initial Rows: 482979
+Final Rows: 482979
+Initial Columns: 44
+Final Columns: 36
+Initial Missing Values: 5682174
+Final Missing Values: 63296
+Duplicates Removed: 0
+Columns Dropped (>95% missing): 8
+  - Facility Type, Due Date, Taxi Company Borough, Taxi Pick Up Location, Bridge Highway Name, Bridge Highway Direction, Road Ramp, Bridge Highway Segment
+
+2. Validation Statistics
+------------------------------
+Invalid Dates (Closed < Created): 68
+Invalid Latitudes: 0
+Invalid Longitudes: 0
+
+3. Outlier Detection Statistics
+------------------------------
+Latitude_outliers: 0
+Longitude_outliers: 20405

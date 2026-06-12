@@ -1,0 +1,14 @@
+{
+  "missing_value_threshold": 0.95,
+  "date_columns": ["Created Date", "Closed Date"],
+  "text_columns": [
+    "Agency", "Agency Name", "Complaint Type", "Descriptor", 
+    "Location Type", "Incident Address", "Street Name", 
+    "City", "Status", "Resolution Description", "Borough", 
+    "Open Data Channel Type", "Park Facility Name", "Park Borough"
+  ],
+  "numeric_columns": ["Latitude", "Longitude"],
+  "zip_code_column": "Incident Zip",
+  "latitude_bounds": [-90, 90],
+  "longitude_bounds": [-180, 180]
+}
